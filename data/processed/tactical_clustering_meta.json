@@ -1,0 +1,135 @@
+{
+  "n_players_clustered": 642,
+  "min_minutes": 600,
+  "pca_explained_variance_ratio": [
+    0.2994,
+    0.2772,
+    0.1182,
+    0.0723,
+    0.0598,
+    0.0454
+  ],
+  "pca_total_variance": 0.8723,
+  "gmm_bic_scores": {
+    "3": 7155.37,
+    "4": 7174.78,
+    "5": 7007.82,
+    "6": 7084.85
+  },
+  "selected_k": 5,
+  "cluster_labels": {
+    "2": "Construtor de Entrelinhas",
+    "1": "Meia-Atacante / Finalizador",
+    "4": "Box-to-Box Dinâmico",
+    "3": "Interior de Apoio / Rotação",
+    "0": "Regista / Volante Construtor"
+  },
+  "everton_cluster_id": 2,
+  "everton_archetype": "Construtor de Entrelinhas",
+  "bahia_internal_comparison": [
+    {
+      "player_id": 263937,
+      "player_name": "Éverton Ribeiro",
+      "minutes": 1318,
+      "archetype": "Construtor de Entrelinhas",
+      "tactical_similarity_score": 100.0,
+      "cosine_similarity": 1.0,
+      "mahalanobis_dist": 0.0,
+      "pillar_creation": 80.1,
+      "pillar_progression": 72.4,
+      "pillar_finishing": 70.6,
+      "pillar_defense": 74.4
+    },
+    {
+      "player_id": 1118194,
+      "player_name": "Rodrigo Nestor",
+      "minutes": 1948,
+      "archetype": "Construtor de Entrelinhas",
+      "tactical_similarity_score": 76.34,
+      "cosine_similarity": 0.6114,
+      "mahalanobis_dist": 2.244,
+      "pillar_creation": 89.9,
+      "pillar_progression": 55.1,
+      "pillar_finishing": 69.7,
+      "pillar_defense": 46.2
+    },
+    {
+      "player_id": 1116234,
+      "player_name": "Caio Alexandre",
+      "minutes": 915,
+      "archetype": "Regista / Volante Construtor",
+      "tactical_similarity_score": 72.18,
+      "cosine_similarity": 0.5121,
+      "mahalanobis_dist": 2.434,
+      "pillar_creation": 62.3,
+      "pillar_progression": 77.2,
+      "pillar_finishing": 29.6,
+      "pillar_defense": 66.9
+    },
+    {
+      "player_id": 934675,
+      "player_name": "Jean Lucas",
+      "minutes": 2258,
+      "archetype": "Meia-Atacante / Finalizador",
+      "tactical_similarity_score": 63.28,
+      "cosine_similarity": 0.2482,
+      "mahalanobis_dist": 2.593,
+      "pillar_creation": 60.6,
+      "pillar_progression": 57.9,
+      "pillar_finishing": 69.5,
+      "pillar_defense": 51.3
+    },
+    {
+      "player_id": 1020027,
+      "player_name": "Nicolás Acevedo",
+      "minutes": 2667,
+      "archetype": "Regista / Volante Construtor",
+      "tactical_similarity_score": 62.52,
+      "cosine_similarity": 0.2838,
+      "mahalanobis_dist": 2.898,
+      "pillar_creation": 27.5,
+      "pillar_progression": 78.1,
+      "pillar_finishing": 49.0,
+      "pillar_defense": 66.9
+    },
+    {
+      "player_id": 902826,
+      "player_name": "Michel Araújo",
+      "minutes": 482,
+      "archetype": "Construtor de Entrelinhas",
+      "tactical_similarity_score": 61.15,
+      "cosine_similarity": 0.4028,
+      "mahalanobis_dist": 3.782,
+      "pillar_creation": 71.9,
+      "pillar_progression": 64.1,
+      "pillar_finishing": 85.6,
+      "pillar_defense": 77.5
+    },
+    {
+      "player_id": 1028125,
+      "player_name": "Erick",
+      "minutes": 1748,
+      "archetype": "Meia-Atacante / Finalizador",
+      "tactical_similarity_score": 46.2,
+      "cosine_similarity": -0.1744,
+      "mahalanobis_dist": 3.344,
+      "pillar_creation": 31.7,
+      "pillar_progression": 55.4,
+      "pillar_finishing": 77.8,
+      "pillar_defense": 48.3
+    },
+    {
+      "player_id": 1784621,
+      "player_name": "Kauê Furquim",
+      "minutes": 202,
+      "archetype": "Interior de Apoio / Rotação",
+      "tactical_similarity_score": 40.53,
+      "cosine_similarity": -0.3112,
+      "mahalanobis_dist": 3.631,
+      "pillar_creation": 51.2,
+      "pillar_progression": 9.6,
+      "pillar_finishing": 11.5,
+      "pillar_defense": 6.1
+    }
+  ]
+}

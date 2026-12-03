@@ -1,0 +1,234 @@
+{
+  "raw": {
+    "stint_raw": {
+      "everton_on": {
+        "label": "Éverton Ribeiro",
+        "mins_on": 1315,
+        "mins_off": 2105,
+        "xg_for_on": 1.461,
+        "xg_for_off": 1.564,
+        "xg_for_diff": -0.102,
+        "xg_against_on": 1.586,
+        "xg_against_off": 1.468,
+        "xg_against_diff": 0.118,
+        "xg_net_on": -0.125,
+        "xg_net_off": 0.095,
+        "xg_net_diff": -0.22,
+        "high_xg_chances_on": 1.163,
+        "high_xg_chances_off": 1.454,
+        "high_xg_chances_diff": -0.29,
+        "shots_on": 14.78,
+        "shots_off": 13.55
+      },
+      "nestor_on": {
+        "label": "Rodrigo Nestor",
+        "mins_on": 1970,
+        "mins_off": 1450,
+        "xg_for_on": 1.517,
+        "xg_for_off": 1.534,
+        "xg_for_diff": -0.017,
+        "xg_against_on": 1.472,
+        "xg_against_off": 1.57,
+        "xg_against_diff": -0.098,
+        "xg_net_on": 0.045,
+        "xg_net_off": -0.036,
+        "xg_net_diff": 0.081,
+        "high_xg_chances_on": 1.416,
+        "high_xg_chances_off": 1.241,
+        "high_xg_chances_diff": 0.175,
+        "shots_on": 13.75,
+        "shots_off": 14.4
+      },
+      "jean_lucas_on": {
+        "label": "Jean Lucas",
+        "mins_on": 2258,
+        "mins_off": 1162,
+        "xg_for_on": 1.371,
+        "xg_for_off": 1.821,
+        "xg_for_diff": -0.45,
+        "xg_against_on": 1.527,
+        "xg_against_off": 1.488,
+        "xg_against_diff": 0.038,
+        "xg_net_on": -0.155,
+        "xg_net_off": 0.333,
+        "xg_net_diff": -0.488,
+        "high_xg_chances_on": 1.196,
+        "high_xg_chances_off": 1.627,
+        "high_xg_chances_diff": -0.431,
+        "shots_on": 12.75,
+        "shots_off": 16.5
+      },
+      "caio_on": {
+        "label": "Caio Alexandre",
+        "mins_on": 917,
+        "mins_off": 2503,
+        "xg_for_on": 1.691,
+        "xg_for_off": 1.463,
+        "xg_for_diff": 0.227,
+        "xg_against_on": 1.936,
+        "xg_against_off": 1.359,
+        "xg_against_diff": 0.577,
+        "xg_net_on": -0.246,
+        "xg_net_off": 0.104,
+        "xg_net_diff": -0.35,
+        "high_xg_chances_on": 1.374,
+        "high_xg_chances_off": 1.33,
+        "high_xg_chances_diff": 0.044,
+        "shots_on": 14.03,
+        "shots_off": 14.02
+      }
+    },
+    "match_level_creation": {
+      "n_matches_er_ge45": 13,
+      "n_matches_er_lt45": 25,
+      "key_passes_per_90_ge45": 9.85,
+      "key_passes_per_90_lt45": 10.52,
+      "big_chances_ge45": 1.85,
+      "big_chances_lt45": 2.6,
+      "opp_half_passes_ge45": 197.5,
+      "opp_half_passes_lt45": 185.4,
+      "possession_ge45": 52.0,
+      "possession_lt45": 54.6
+    }
+  },
+  "rapm": {
+    "alpha": 15.0,
+    "n_bootstrap": 1500,
+    "n_stints_modeled": 187,
+    "total_minutes_modeled": 3406,
+    "players": {
+      "everton_on": {
+        "label": "Éverton Ribeiro",
+        "xg_for_90": {
+          "point": -0.148,
+          "boot_mean": -0.137,
+          "ci_95_low": -0.879,
+          "ci_95_high": 0.603,
+          "prob_positive": 0.357
+        },
+        "xg_against_90": {
+          "point": 0.215,
+          "boot_mean": 0.205,
+          "ci_95_low": -0.461,
+          "ci_95_high": 0.889,
+          "prob_positive": 0.721
+        },
+        "xg_net_90": {
+          "point": -0.363,
+          "boot_mean": -0.342,
+          "ci_95_low": -1.317,
+          "ci_95_high": 0.514,
+          "prob_positive": 0.247
+        },
+        "high_xg_chances_90": {
+          "point": -0.311,
+          "boot_mean": -0.31,
+          "ci_95_low": -1.552,
+          "ci_95_high": 0.778,
+          "prob_positive": 0.302
+        }
+      },
+      "nestor_on": {
+        "label": "Rodrigo Nestor",
+        "xg_for_90": {
+          "point": -0.366,
+          "boot_mean": -0.366,
+          "ci_95_low": -1.015,
+          "ci_95_high": 0.286,
+          "prob_positive": 0.135
+        },
+        "xg_against_90": {
+          "point": 0.382,
+          "boot_mean": 0.342,
+          "ci_95_low": -0.375,
+          "ci_95_high": 0.985,
+          "prob_positive": 0.839
+        },
+        "xg_net_90": {
+          "point": -0.748,
+          "boot_mean": -0.708,
+          "ci_95_low": -1.604,
+          "ci_95_high": 0.252,
+          "prob_positive": 0.074
+        },
+        "high_xg_chances_90": {
+          "point": -0.42,
+          "boot_mean": -0.435,
+          "ci_95_low": -1.503,
+          "ci_95_high": 0.543,
+          "prob_positive": 0.195
+        }
+      },
+      "jean_lucas_on": {
+        "label": "Jean Lucas",
+        "xg_for_90": {
+          "point": -0.406,
+          "boot_mean": -0.401,
+          "ci_95_low": -0.969,
+          "ci_95_high": 0.112,
+          "prob_positive": 0.065
+        },
+        "xg_against_90": {
+          "point": -0.083,
+          "boot_mean": -0.1,
+          "ci_95_low": -0.643,
+          "ci_95_high": 0.415,
+          "prob_positive": 0.359
+        },
+        "xg_net_90": {
+          "point": -0.322,
+          "boot_mean": -0.301,
+          "ci_95_low": -0.982,
+          "ci_95_high": 0.355,
+          "prob_positive": 0.177
+        },
+        "high_xg_chances_90": {
+          "point": -0.351,
+          "boot_mean": -0.31,
+          "ci_95_low": -1.326,
+          "ci_95_high": 0.595,
+          "prob_positive": 0.245
+        }
+      },
+      "caio_on": {
+        "label": "Caio Alexandre",
+        "xg_for_90": {
+          "point": 0.199,
+          "boot_mean": 0.202,
+          "ci_95_low": -0.406,
+          "ci_95_high": 0.864,
+          "prob_positive": 0.73
+        },
+        "xg_against_90": {
+          "point": 0.776,
+          "boot_mean": 0.794,
+          "ci_95_low": 0.113,
+          "ci_95_high": 1.517,
+          "prob_positive": 0.989
+        },
+        "xg_net_90": {
+          "point": -0.577,
+          "boot_mean": -0.592,
+          "ci_95_low": -1.479,
+          "ci_95_high": 0.225,
+          "prob_positive": 0.081
+        },
+        "high_xg_chances_90": {
+          "point": -0.009,
+          "boot_mean": -0.028,
+          "ci_95_low": -0.981,
+          "ci_95_high": 0.965,
+          "prob_positive": 0.465
+        }
+      }
+    },
+    "controls_xg_net_90": {
+      "is_home": 0.761,
+      "opp_pts_z": -1.018,
+      "opp_gd_z": 0.13,
+      "state_leading": -1.35,
+      "state_trailing": 0.393,
+      "intercept": 0.871
+    }
+  }
+}

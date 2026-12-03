@@ -1,0 +1,29 @@
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Intermediate HTML renders & PDF preview thumbnails
+report/*.html
+report/preview_pages/
+docs/linkedin_carousel/carousel.html
+
+# Large raw API caches (reproducible via src/collect/*)
+data/raw/
+
+# Stray local image files in root
+035b0db36c9ed5e3225f05cac2dc53ad.jpg
+everton_ribeiro_bahia.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
